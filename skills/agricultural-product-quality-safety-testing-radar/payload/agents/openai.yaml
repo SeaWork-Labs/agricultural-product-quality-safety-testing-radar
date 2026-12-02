@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农产品质量安全检测招投标商机雷达"
+display_name_en: "Agricultural Product Quality Safety Testing Radar"
+short_description: "查询农产品抽检、风险监测及残留检测商机"
+description: "查询农产品质量安全检测招采线索，按产品类别、样品数量、抽样区域、检测指标与方法、资质能力、样品流转、质量控制、报告验收和金额口径核验，并排除农业工程质量检测、土壤肥料检测、加工食品检测、动植物疫病检测及孤立实验室设备采购；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $agricultural-product-quality-safety-testing-radar 查询农产品质量安全检测商机，并保留样品类别数量、指标方法、资质、质量控制、报告和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天农产品质量安全检测项目，先看第1页。"
+  - "查广东蔬菜水果、畜禽产品和水产品质量安全抽检及风险监测商机。"
+  - "分析近6个月农产品质量安全检测中标线索，说明样品类别数量、检测指标方法、资质、报告和金额口径。"
+examples_en:
+  - "Find nationwide agricultural product quality and safety testing tenders from the past 30 days, starting with page one."
+  - "Find safety sampling and risk monitoring opportunities for produce, livestock products and aquatic products in Guangdong."
+  - "Analyze six months of testing awards by sample category, quantity, analyte, method, qualification, report and amount basis."
+interface:
+  display_name: "农产品质量安全检测招投标商机雷达"
+  short_description: "查询农产品抽检、风险监测及残留检测商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $agricultural-product-quality-safety-testing-radar 查询农产品质量安全检测商机。"
